@@ -9,41 +9,41 @@ private final DatabaseScriptHelper scriptHelper =
 ```
 
 ### Construction des requêtes
-* table : [[drop|#drop table], [check|#check table]]
-* view : [[create|#create view], [drop|#drop view], [check|#check view]]
-* index : [[create|#create index], [drop|#drop index], [check|#check index]]
-* constraint : [[create|#create constraint], [drop|#drop constraint], [check|#check constraint]]
+* table : [[drop|#drop table]], [[check|#check table]]
+* view : [[create|#create view]], [[drop|#drop view]], [[check|#check view]]
+* index : [[create|#create index]], [[drop|#drop index]], [[check|#check index]]
+* constraint : [[create|#create constraint]], [[drop|#drop constraint]], [[check|#check constraint]]
 
 #### _Table_
-{anchor:drop table}
+<a id="drop table">drop table</a>
 ```java
 scriptHelper.buildDropTableScript(new SqlTable("MA_TABLE"));
 ```
 
-{anchor:check table}
+<a id="check table">check table</a>
 ```java
 scriptHelper.buildLogTableCreationScript(new SqlTable("MA_TABLE"));
 ```
 
 #### _View_
-{anchor:create view}
+<a id="create view">create view</a>
 ```java
 scriptHelper.buildCreateViewScript(new SqlView("VU_MA_TABLE",
                                                "select * from MA_TABLE"));
 ```
 
-{anchor:drop view}
+<a id="drop view">drop view</a>
 ```java
 scriptHelper.buildDropViewScript(new SqlView("VU_MA_TABLE"));
 ```
 
-{anchor:check view}
+<a id="check view">check view</a>
 ```java
 scriptHelper.buildLogViewCreationScript(new SqlView("VU_MA_TABLE"));
 ```
 
 #### _Index_
-{anchor:create index}
+<a id="create index">create index</a>
 ```java
 scriptHelper.buildCreateIndexScript(new SqlIndex("X1_MA_TABLE",
                                                  Type.UNIQUE,
@@ -51,18 +51,18 @@ scriptHelper.buildCreateIndexScript(new SqlIndex("X1_MA_TABLE",
                                                  new SqlField("MA_COL")));
 ```
 
-{anchor:drop index}
+<a id="drop index">drop index</a>
 ```java
 scriptHelper.buildDropIndexScript(new SqlIndex("X1_MA_TABLE"));
 ```
 
-{anchor:check index}
+<a id="check index">check index</a>
 ```java
 scriptHelper.buildLogIndexCreationScript(new SqlIndex("X1_MA_TABLE"));
 ```
 
 #### _Constraint_
-{anchor:create constraint}
+<a id="create constraint">create constraint</a>
 ```java
 scriptHelper.buildCreateConstraintScript(new SqlConstraint("FK_MERE_MA_TABLE",
                                                            new SqlTable("MA_TABLE"),
@@ -72,12 +72,12 @@ scriptHelper.buildCreateConstraintScript(new SqlConstraint("FK_MERE_MA_TABLE",
                                                                new SqlField("COL_B")}));
 ```
 
-{anchor:drop constraint}
+<a id="drop constraint">drop constraint</a>
 ```java
 scriptHelper.buildDropConstraintScript(new SqlConstraint("FK_MERE_MA_TABLE"));
 ```
 
-{anchor:check constraint}
+<a id="check constraint">check constraint</a>
 ```java
 scriptHelper.buildLogConstraintCreationScript(new SqlConstraint("FK_MERE_MA_TABLE"));
 ```
