@@ -20,7 +20,7 @@ private final DatabaseScriptHelper scriptHelper =
 scriptHelper.buildDropTableScript(new SqlTable("MA_TABLE"));
 ```
 
-<a id="check table">check table</a>
+check table<a id="check table"></a>
 ```java
 scriptHelper.buildLogTableCreationScript(new SqlTable("MA_TABLE"));
 ```
