@@ -9,8 +9,8 @@ private final DatabaseScriptHelper scriptHelper =
 ```
 
 ### Construction des requêtes
-* table : [[drop|#drop table]], [[check|#check table]]
-* view : [[create|#create view]], [[drop|#drop view]], [[check|#check view]]
+* table : [drop](#drop table), [check](#check table)
+* view : [create](#create view), [drop](#drop view), [check](#check view)
 * index : [[create|#create index]], [[drop|#drop index]], [[check|#check index]]
 * constraint : [[create|#create constraint]], [[drop|#drop constraint]], [[check|#check constraint]]
 
