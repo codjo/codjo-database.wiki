@@ -1,5 +1,3 @@
-\\
-
 ### Intégration dans le pom :
 Dans le fichier ```pom.xml``` du module utilisant ```codjo-database```, ajouter la dépendance suivante :
 
